@@ -25,6 +25,7 @@ const EndpointButton = WithEndpoint(Button);
 ...
 
 <EndpointButton endpoint={exampleEndpoint} type="click" fullpath="test" value={42}>
-    Click Here
+    Trigger
 </EndpointButton>
 ```
+![A button, labelled "Trigger", that has been created using the WithEndpoint hook to automatically send a value to an endpoint](https://github.com/stfc-aeg/odin-react/blob/master/docs/img/WithEndpoint_example.png)
