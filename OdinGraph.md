@@ -1,6 +1,8 @@
 A Data Graphing component based off the [Plotly](https://plotly.com/javascript/) graphing library. This component will allow you to produce interactive graphs to display the data from an Endpoint.
 
-Currently, this component can produce both line graphs, and heatmaps, as required. Data can be provided as an array of values, or as an array of arrays of values, effectively as a 2 dimensional array. Depending on the type of graph required, this will either be for multiple datasets, or for a 2 dimensional array. 
+Currently, this component can produce both line graphs, and heatmaps, as required. Data can be provided as an array of values, or as an array of arrays of values, effectively as a 2 dimensional array. Depending on the type of graph required, this will either be for multiple datasets, or for a 2 dimensional array.
+
+Because this component uses the Plotly library, it allows a user to manipulate the graph if required. The graphs produced can be zoomed and panned, and if multiple datasets are present, individual datasets can be shown or hidden if required. Graphs can also be exported as PNG images.
 
 ## Properties
 * ### prop_data (Data Object/Array)
