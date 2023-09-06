@@ -1,5 +1,5 @@
 ## Tutorial Pages
-
+* [Connecting Components to Adapters](https://github.com/stfc-aeg/odin-react/wiki/Tutorial-%E2%80%90-Connecting-Components-to-Adapters)
 ## Component Descriptions
 * [DropdownSelector](https://github.com/stfc-aeg/odin-react/wiki/DropdownSelector)
 * [OdinApp](https://github.com/stfc-aeg/odin-react/wiki/OdinApp)
