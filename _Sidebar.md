@@ -1,10 +1,14 @@
 ## Tutorial Pages
 
 ## Component Descriptions
+* [DropdownSelector](https://github.com/stfc-aeg/odin-react/wiki/DropdownSelector)
 * [OdinApp](https://github.com/stfc-aeg/odin-react/wiki/OdinApp)
-* [TitleCard](https://github.com/stfc-aeg/odin-react/wiki/TitleCard)
-* [StatusBox](https://github.com/stfc-aeg/odin-react/wiki/StatusBox)
 * [OdinGraph](https://github.com/stfc-aeg/odin-react/wiki/OdinGraph)
+* [StatusBox](https://github.com/stfc-aeg/odin-react/wiki/StatusBox)
+* [TitleCard](https://github.com/stfc-aeg/odin-react/wiki/TitleCard)
+* [ToggleSwitch](https://github.com/stfc-aeg/odin-react/wiki/ToggleSwitch)
+
+
 ## Custom Hooks
 * [useAdapterEndpoint](https://github.com/stfc-aeg/odin-react/wiki/useAdapterEndpoint)
 * [WithEndpoint](https://github.com/stfc-aeg/odin-react/wiki/WithEndpoint)
