@@ -4,7 +4,7 @@
 * [DropdownSelector](https://github.com/stfc-aeg/odin-react/wiki/DropdownSelector)
 * [OdinApp](https://github.com/stfc-aeg/odin-react/wiki/OdinApp)
 * [OdinGraph](https://github.com/stfc-aeg/odin-react/wiki/OdinGraph)
-* [OdinDoubleSlider](https://github.com/stfc-aeg/odin-react/wiki/DoubleSlider)
+* [OdinDoubleSlider](https://github.com/stfc-aeg/odin-react/wiki/Double-Slider)
 * [StatusBox](https://github.com/stfc-aeg/odin-react/wiki/StatusBox)
 * [TitleCard](https://github.com/stfc-aeg/odin-react/wiki/TitleCard)
 * [ToggleSwitch](https://github.com/stfc-aeg/odin-react/wiki/ToggleSwitch)
