@@ -1,4 +1,4 @@
-This component is designed to encompass the rest of the App and should therefore be a top level component within the Applcation's structure.
+This component is designed to encompass the rest of the App and should therefore be a top level component within the application's structure.
 
 It provides a Navigation bar at the top which will allow links to each of it's child pages. These individual pages should be fully self contained within a single `JSX` component, otherwise they may get split up by the `OdinApp`.
 
