@@ -1,43 +1,34 @@
-The OdinDoubleSlider component allows the user to access a range value that has a higher and a lower value. This can be used to send a pair of values such as a Min/Max. The Value accessible from it is returned as an array of two objects, so if wrapping it with the [WithEndpoint](https://github.com/stfc-aeg/odin-react/wiki/WithEndpoint) hook, care must be taken to ensure the selected path and endpoint expect an array to be provided.
+The `OdinDoubleSlider` component allows the user to access a range value that has a higher and a lower value. This can be used to send a pair of values such as a Min/Max. The Value accessible from it is returned as an array of two objects, so if wrapping it with the [WithEndpoint](https://github.com/stfc-aeg/odin-react/wiki/WithEndpoint) hook, care must be taken to ensure the selected path and endpoint expect an array to be provided.
 
-The component can be provided with a title, a min/max for the available range (which can, as with all JSX components, be provided programmatically and adjusted whilst the GUI is running)
+The Double Slider component has a handful of configurable render options depending on what information is desired. By default, it shows the minimum and maximum value at either end of the sliders, and a tooltip that appears showing the current values when the mouse is hovered over the component.
+
+> [!NOTE]
+> The slider can accept two event handling functions as Props. These have names that do not quite match their behaviour as might be expected, but have been named this way to allow the `DoubleSlider` to work seamlessly with the `WithEndpoint` hook.
 
 ## Properties
-- ### min (number)
-The lowest available value for the range. Defaults to 0
 
-- ### max (number)
-The highest available value for the range. Defaults to 100
+```tsx
+import { OdinDoubleSlider } from 'odin-react';
+```
 
-- ### steps (number)
-The Step of each value available for the range, between the values selectable. Defaults to 1.
-
-- ### low (number)
-The current value of the left slider. By default, this starts at the same value as Min, but can be manually or programmatically set
-
-- ### high (number)
-The current value of the right slider. By default, this starts at the same value as Max, but can be manually or programmatically set
-
-- ### title (string)
-the title to display above the range track
-
-- ### onChange (event handling function)
-The event handler to be called when the values change
-
-- ### showTooltip (bool)
-Set whether to show the tooltip of the current values when hovering over the range
-
-- ### tooltipPosition (string)
-The position of the tooltip, if set to show. options are "top", "bottom", "left" or "right". defaults to "top"
-
-- ### showTitle (bool)
-Set whether to show the title, if one is provided
-
-- ### disabled (bool)
-If set to true, this disables all interaction with the slider
-
-- ### showMinMaxLabels (bool)
-Set whether to see the labels at either end of the range track, which display the min/max values available.
-
+|Name   | Type   | Default | Description |
+| ---   | ----   | ------- | ----------- |
+| title | `string` | | If set, will display a title centred above the double slider |
+| min   | `number` | `0` | The lowest value possible on the sliders |
+| max   | `number` | `100` | The maximum value on the sliders |
+| step  | `number` | `1` | The smallest step a slider can move |
+| value | `number[]` | `[min, max]` | The combined value of the two sliders into an array. |
+| showTooltip | 'boolean' | `true` | Control whether the tooltip that shows the current slider values appears on hover or not |
+| showMinMaxValues | 'boolean' | `true` | Control whether the Minimum and Maximum values are displayed at either end of the sliders |
+| tooltipPosition | `Bootstrap.OverlayTriggerProps.Placement` | `"auto"` | Control the position of the tooltip. see [The Bootstrap Overlay page](https://react-bootstrap.netlify.app/docs/components/overlays/#examples-1) for examples on what positions are available.
+| disabled | `boolean` | | Control if the component can be interacted with.
+| onChange | `React.ChangeEventHandler` | | A method that gets called when the slider values change. Will be called every time the slider value changes, before the mouse is released. Allows the component to be wrapped by the [WithEndpoint](https://github.com/stfc-aeg/odin-react/wiki/WithEndpoint) hook.
+| onKeyPress | `React.KeyboardEventHandler` | | A method that gets called when the mouse is released after dragging. Named oddly to allow the component to be wrapped by the [WithEndpoint](https://github.com/stfc-aeg/odin-react/wiki/WithEndpoint) hook and utilise the same event handling that controls text boxes.
 
 ## Example
+
+```tsx
+
+<OdinDoubleSlider title="Example" />
+<OdinDoubleSlider min={-20} max={20} step={0.5} showTooltip={false} showMinMaxValues={false}/>
+```
