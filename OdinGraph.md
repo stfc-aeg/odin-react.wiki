@@ -78,4 +78,18 @@ const data_1d_multiple = [Array.from(Array(5), () => Math.round(Math.random()*10
 ```
 ![Example Image of a Heatmap graph produced by OdinGraph](https://github.com/stfc-aeg/odin-react/blob/master/docs/img/OdinGraph_example_heatmap.png)
 
-*TODO: Example of the mid-complex data structure, using Axis and GraphData[]*
+```tsx
+
+var mid_data: GraphData[] = [
+    {data: Array.from(Array(10), () => Math.round(Math.random()*10)), axis: 1},
+    {data: Array.from(Array(10), () => Math.round(Math.random()*10)), axis: 2}
+]
+
+const axis_def: Axis[] = [
+    {side: "left", title: "Voltage", invert: true},
+    {side: "right", title: "Current", range: [0, 15]}
+]
+...
+<OdinGraph data={mid_data} axis={axis_def} series_names={["Voltage, "Current"]}/>
+```
+![Example Image of a line graph produced using the GraphData and Axis options](https://github.com/stfc-aeg/odin-react/blob/master/docs/img/OdinGraph_example_complex.png)
