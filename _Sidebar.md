@@ -1,3 +1,7 @@
+# Wiki Unmaintained. Go to [Github Pages](https://stfc-aeg.github.io/odin-react/) for updated and Interactive Documentation.
+
+***
+***
 # [Home](https://github.com/stfc-aeg/odin-react/wiki)
 ## Tutorial Pages
 * [Connecting Components to Adapters](https://github.com/stfc-aeg/odin-react/wiki/Tutorial-%E2%80%90-Connecting-Components-to-Adapters)
