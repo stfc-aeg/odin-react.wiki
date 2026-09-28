@@ -1,5 +1,11 @@
+# This wiki is **NO LONGER MAINTAINED** and should be considered outdated.
+See the [Github Pages](https://stfc-aeg.github.io/odin-react/) for updated and interactive documentation.
+
+***
+***
 # Welcome to the **odin-react** wiki
-### Now updated to Version 2!
+
+
 
 Odin React is a [React](https://react.dev/) package designed to make the development of GUIs for Odin Control interfaces easier, faster, and more uniform.
 
